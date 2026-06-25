@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Xchanges — Craft believable conversations</title>
+<link rel="icon" href="data:,">
+
+<!-- Tailwind (CDN, dev-friendly, no build step needed) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: { extend: {} }
+  };
+</script>
+
+<!-- Babel standalone: transforms JSX in the browser, leaves ESM import/export untouched -->
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+<!-- Import map: resolve bare specifiers to ESM CDN builds -->
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react/jsx-runtime": "https://esm.sh/react@18.3.1/jsx-runtime",
+    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+    "framer-motion": "https://esm.sh/framer-motion@11.3.19?external=react",
+    "html2canvas": "https://esm.sh/html2canvas@1.4.1"
+  }
+}
+</script>
+
+<link rel="stylesheet" href="./src/styles/platforms.css" />
+
+<style>
+  body { font-family: -apple-system, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-thumb { background: rgba(128,128,128,.4); border-radius: 4px; }
+</style>
+</head>
+<body class="bg-slate-100 dark:bg-slate-900 transition-colors">
+  <div id="root"></div>
+
+  <script type="module" src="./src/bootstrap.js"></script>
+</body>
+</html>

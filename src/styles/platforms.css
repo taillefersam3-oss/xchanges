@@ -1,0 +1,119 @@
+/* ===== Shared phone frame ===== */
+.xc-phone {
+  width: 100%;
+  max-width: 380px;
+  height: 680px;
+  margin: 0 auto;
+  border-radius: 28px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 50px rgba(0,0,0,.25);
+  position: relative;
+  font-size: 14.5px;
+}
+
+.xc-msgs {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.xc-bubble-row {
+  display: flex;
+  width: 100%;
+  margin-bottom: 2px;
+}
+.xc-bubble-row.me { justify-content: flex-end; }
+.xc-bubble-row.them { justify-content: flex-start; }
+
+.xc-meta {
+  font-size: 10.5px;
+  opacity: .6;
+  margin-top: 2px;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+/* ===== WhatsApp ===== */
+.xc-wa { background: #0b141a; color: #e9edef; font-family: Helvetica, Arial, sans-serif; }
+.xc-wa .xc-header { background: #202c33; padding: 10px 14px; display: flex; align-items: center; gap: 10px; }
+.xc-wa .xc-msgs { background-image: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80"><rect width="80" height="80" fill="%230b141a"/></svg>'); }
+.xc-wa .xc-bubble { max-width: 76%; padding: 6px 9px 7px; border-radius: 8px; position: relative; line-height: 1.3; }
+.xc-wa .xc-bubble.me { background: #005c4b; color: #e9edef; border-top-right-radius: 2px; }
+.xc-wa .xc-bubble.them { background: #202c33; color: #e9edef; border-top-left-radius: 2px; }
+.xc-wa .xc-ticks { color: #8696a0; }
+.xc-wa .xc-ticks.read { color: #53bdeb; }
+.xc-wa .xc-typing-dots span { background: #8696a0; }
+.xc-wa .xc-composer { background: #202c33; padding: 8px 12px; }
+
+/* ===== Messenger ===== */
+.xc-fb { background: #0b0b0f; color: #fff; font-family: "Segoe UI", Helvetica, Arial, sans-serif; }
+.xc-fb .xc-header { background: linear-gradient(90deg,#7b2ff7,#3b82f6); padding: 10px 14px; display: flex; align-items: center; gap: 10px; }
+.xc-fb .xc-bubble { max-width: 76%; padding: 8px 12px; border-radius: 18px; line-height: 1.3; }
+.xc-fb .xc-bubble.me { background: linear-gradient(135deg,#7b2ff7,#3b82f6); color: #fff; }
+.xc-fb .xc-bubble.them { background: #2b2b30; color: #fff; }
+.xc-fb .xc-typing-dots span { background: #b3b3c6; }
+.xc-fb .xc-composer { background: #18181c; padding: 8px 12px; }
+.xc-fb .xc-seen-avatar { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+
+/* ===== iMessage ===== */
+.xc-im { background: #fff; color: #000; font-family: -apple-system,"SF Pro Text",Helvetica,Arial,sans-serif; }
+.xc-im .xc-header { background: #f7f7f8; padding: 10px 14px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #e5e5ea; }
+.xc-im .xc-bubble { max-width: 76%; padding: 7px 12px; border-radius: 18px; line-height: 1.32; font-size: 15px; }
+.xc-im .xc-bubble.me { background: #0a84ff; color: #fff; }
+.xc-im .xc-bubble.them { background: #e9e9eb; color: #000; }
+.xc-im .xc-meta.me { color: #8e8e93; justify-content: flex-end; }
+.xc-im .xc-typing-dots span { background: #8e8e93; }
+.xc-im .xc-composer { background: #f7f7f8; padding: 8px 12px; border-top: 1px solid #e5e5ea; }
+
+/* ===== Instagram ===== */
+.xc-ig { background: #000; color: #fff; font-family: Helvetica, Arial, sans-serif; }
+.xc-ig .xc-header { background: #000; padding: 10px 14px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #262626; }
+.xc-ig .xc-bubble { max-width: 76%; padding: 8px 12px; border-radius: 20px; line-height: 1.3; }
+.xc-ig .xc-bubble.me { background: linear-gradient(135deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5); color: #fff; }
+.xc-ig .xc-bubble.them { background: #262626; color: #fff; }
+.xc-ig .xc-typing-dots span { background: #8e8e8e; }
+.xc-ig .xc-composer { background: #000; padding: 8px 12px; border-top: 1px solid #262626; }
+.xc-ig .xc-send-btn { background: linear-gradient(135deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5); }
+.xc-ig .xc-seen-dot { width: 6px; height: 6px; border-radius: 50%; background: #8e8e8e; display: inline-block; }
+
+/* ===== Telegram ===== */
+.xc-tg { background: #0e1621; color: #fff; font-family: Roboto, Helvetica, Arial, sans-serif; }
+.xc-tg.light { background: #e7ebf0; color: #000; }
+.xc-tg .xc-header { background: #17212b; padding: 10px 14px; display: flex; align-items: center; gap: 10px; }
+.xc-tg.light .xc-header { background: #fff; border-bottom: 1px solid #e2e2e2; }
+.xc-tg .xc-bubble { max-width: 76%; padding: 6px 10px; border-radius: 12px; line-height: 1.3; }
+.xc-tg .xc-bubble.me { background: #2b5278; color: #fff; }
+.xc-tg.light .xc-bubble.me { background: #effdde; color: #000; }
+.xc-tg .xc-bubble.them { background: #182533; color: #fff; }
+.xc-tg.light .xc-bubble.them { background: #fff; color: #000; border: 1px solid #e2e2e2; }
+.xc-tg .xc-typing-dots span { background: #6d7f8f; }
+.xc-tg .xc-composer { background: #17212b; padding: 8px 12px; }
+.xc-tg.light .xc-composer { background: #fff; border-top: 1px solid #e2e2e2; }
+.xc-tg .xc-ticks.read { color: #4fc3f7; }
+
+/* ===== Typing dots ===== */
+.xc-typing-dots { display: inline-flex; gap: 3px; align-items: center; padding: 2px 4px; }
+.xc-typing-dots span {
+  width: 6px; height: 6px; border-radius: 50%;
+  display: inline-block;
+  animation: xc-bounce 1.2s infinite ease-in-out;
+}
+.xc-typing-dots span:nth-child(2) { animation-delay: .15s; }
+.xc-typing-dots span:nth-child(3) { animation-delay: .3s; }
+@keyframes xc-bounce {
+  0%, 60%, 100% { transform: translateY(0); opacity: .5; }
+  30% { transform: translateY(-4px); opacity: 1; }
+}
+
+/* Messenger wave variant */
+.xc-fb .xc-typing-dots span { animation-name: xc-wave; }
+@keyframes xc-wave {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-3px) scale(1.15); }
+}

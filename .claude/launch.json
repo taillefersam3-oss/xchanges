@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "xchanges",
+      "runtimeExecutable": "perl",
+      "runtimeArgs": ["serve.pl"],
+      "port": 8123
+    }
+  ]
+}
